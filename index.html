@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Odin Form</title>
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="shortcut icon"
+      href="assets/odin-lined.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <div class="hero">
+      <img src="./assets/odin-lined.png" alt="" />
+      <h1>ODIN</h1>
+    </div>
+    <div class="form-container">
+      <form action="">
+        <div>
+          This is not a real online service! You know you need something like
+          this in your life to help you realize your deepest dreams. <br />
+          Sign up now to get started. <br /><br />
+          You know you want to.
+        </div>
+        <fieldset>
+          <label for="name"
+            >First Name:
+            <input
+              type="text"
+              name="name"
+              id="name"
+              placeholder="Enter your first name"
+              autocomplete="off"
+            />
+          </label>
+
+          <label for="surname"
+            >Last Name:
+            <input
+              type="text"
+              name="surname"
+              id="surname"
+              placeholder="Enter your last name"
+              autocomplete="off"
+            />
+          </label>
+
+          <label for="email"
+            >Email:
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="example@example.com"
+            />
+          </label>
+
+          <label for="phone-number"
+            >Phone Number
+            <input
+              type="tel"
+              id="phone-number"
+              name="phone-number"
+              pattern="[0-9]{9}"
+              placeholder="example"
+            />
+          </label>
+          <label for="password"
+            >Password
+            <input
+              type="password"
+              id="password"
+              name="password"
+              minlength="8"
+              placeholder="Password"
+            />
+          </label>
+
+          <label for="confirm-password"
+            >Confirm password
+            <input
+              type="password"
+              id="confirm-password"
+              name="confirm-password"
+              minlength="8"
+              placeholder="Password"
+            />
+          </label>
+        </fieldset>
+        <button type="submit">Create Account</button>
+        <p>Already have an account? <a href="">Log in</a></p>
+      </form>
+    </div>
+  </body>
+</html>

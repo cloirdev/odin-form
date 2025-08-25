@@ -1,0 +1,137 @@
+@font-face {
+  font-family: "Viking";
+  src: url("./font/floki.woff2");
+}
+
+body {
+  display: flex;
+  height: 100vh;
+  font-family: "Roboto", Oxygen, Ubuntu, Cantarell, "Open Sans",
+    "Helvetica Neue", sans-serif;
+}
+
+.hero {
+  background: url(./assets/viking.webp) no-repeat 20%;
+  user-select: none;
+  background-size: cover;
+  height: 100%;
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+img {
+  width: 150px;
+}
+
+h1 {
+  font-family: "Viking", system-ui, Roboto, "Helvetica Neue", sans-serif;
+  font-size: 6rem;
+  color: white;
+}
+
+.form-container {
+  background: url(assets/fjord.webp) no-repeat;
+  background-position: 0 70%;
+  background-size: 100%;
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  background-color: transparent;
+  color: white;
+  width: 800px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background: linear-gradient(
+    135deg,
+    rgba(84, 84, 84, 0.5),
+    rgba(15, 15, 15, 0.5)
+  );
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 50px 10px;
+  gap: 20px 0;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  width: 40%;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+input {
+  width: 80%;
+  padding: 5px 0 5px 10px;
+  border-radius: 5px;
+  border: none;
+  outline: 1px solid #dedede;
+  transition: box-shadow 0.3s ease-in-out, outline 0.3s ease-in-out;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0)
+  );
+  color: white;
+}
+
+input:focus {
+  box-shadow: 4px 4px 4px rgb(98, 98, 98);
+  outline: 2px solid rgba(0, 88, 203, 0.866);
+}
+
+input::placeholder {
+  color: white;
+}
+
+input:not(:placeholder-shown):valid {
+  outline: 2px solid green;
+}
+
+input:not(:placeholder-shown):invalid {
+  outline: 2px solid red;
+}
+
+input:focus:invalid {
+  outline: 2px solid rgb(255, 213, 0);
+}
+
+button {
+  background-color: #596d48;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 10px 25px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+a {
+  font-weight: bold;
+  color: #a5c986;
+}
